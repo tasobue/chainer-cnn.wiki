@@ -43,11 +43,11 @@ Command following script then you can edit .bash_profile.
 
 Add following new path setting.
 
-`export PATH="/usr/local/Cellar/.pyenv/shims:$PATH"
+`export PATH="/usr/local/Cellar/.pyenv/shims:$PATH"`
 
-export PATH=${PYENV_ROOT}/bin:$PATH
+`export PATH=${PYENV_ROOT}/bin:$PATH`
 
-eval "$(pyenv init -)"`
+`eval "$(pyenv init -)"`
 
 Push esc key to finish edit mode.
 
