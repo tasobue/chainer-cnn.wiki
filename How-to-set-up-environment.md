@@ -16,9 +16,11 @@ Command following script in terminal then start install.
 
 Check results.
 Command following script in terminal. If install failed, return Warning.
+
 `$ brew doctor`
 
 Update home-brew.
+
 `brew update`
 
 # 2. install pyenv by homebrew
