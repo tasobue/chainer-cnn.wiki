@@ -12,4 +12,5 @@ Mac Sierra 10.12.6
 
  # 1. install homebrew
 Command below script in terminal
+
 `$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" `
